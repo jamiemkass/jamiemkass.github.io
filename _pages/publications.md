@@ -12,7 +12,7 @@ Peer-reviewed
 
 <hr>2026<hr>
 
-<li>Warren, D. L., <b>Kass, J. M.</b>, Cassadei-Ferreira, A., Dinnage, R., Economo, E. P. (2026). Randomization analyses in species distribution modeling. <i>Biogeography Research</i>, Accepted.
+<li>Warren, D. L., <b>Kass, J. M.</b>, Cassadei-Ferreira, A., Dinnage, R., Economo, E. P. (2026). Randomization analyses in species distribution modeling. <i>Biogeography Research</i>, Accepted.</li>
 
 <li>Teo, E. J. M., Ohsugi, Y., Tan, Y. Y., Nyanasengeran, M., Kelava, S., Kazim, A. R., Amarga, A. K., Chin, H. C., Gofton, A. W., Qiu, Y., Matsuno, K., Kuo C. C., <b>Kass, J. M.</b>, Heath, A. C. G., Apanaskevich, D. A., Barker, S. C., Skerratt, L., Nakao, R. (2026). Prioritising zoonotic disease vectors under climate change: ticks of the East Asian-Australasian Flyway. <i>Science in One Health</i>, 5, 100181.</li>
 
